@@ -1,0 +1,106 @@
+/* Importamos una fuente digital para la pantalla */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', sans-serif;
+    display: flex;
+    flex-direction: column; /* <-- Añade esta línea */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #47739e;
+}
+.calculator {
+    width: 340px;
+    padding: 25px;
+    border-radius: 40px;
+    background-color: #3c4148;
+    /* La clave del Neumorfismo: dos sombras para crear efecto de volumen */
+    box-shadow: 10px 10px 20px #2c3036,
+                -10px -10px 20px #4a5058;
+}
+
+.display {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    /* Sombra interior para dar efecto de profundidad (pantalla hundida) */
+    box-shadow: inset 5px 5px 10px #8090a7,
+                inset -5px -5px 10px #a4b4c9;
+}
+
+.display input {
+    width: 100%;
+    height: 70px;
+    background: transparent;
+    border: none;
+    text-align: right;
+    font-size: 52px;
+    color: #d18888;
+    font-family: 'Orbitron', sans-serif; /* Fuente tipo digital */
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px; /* Aumentamos el espacio entre botones */
+}
+
+button {
+    height: 65px;
+    border: none;
+    border-radius: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #3c4148;
+    color: #e0e0e0;
+    /* Sombra para que los botones parezcan elevados */
+    box-shadow: 5px 5px 10px #7aaaf1,
+                -5px -5px 10px #7ea5d8;
+    transition: all 0.1s ease-in-out;
+}
+
+button:hover {
+    color: #9e1a62; /* Color naranja al pasar el cursor */
+}
+
+/* Efecto de botón presionado */
+button:active {
+    font-size: 21px;
+    /* Sombra interior para que el botón parezca hundido */
+    box-shadow: inset 5px 5px 10px #2c3036,
+                inset -5px -5px 10px #4a5058;
+    color: #ac2669;
+}
+
+.operator {
+    color: #a05757; /* Color naranja para los operadores */
+}
+
+.equal {
+    grid-column: span 2;
+    background-color: #5f57a0;
+    color: #3c4148;
+    font-weight: bold;
+}
+
+.equal:hover {
+    color: #5f57a0;
+}
+
+.equal:active {
+    box-shadow: inset 5px 5px 10px #5f57a0,
+                inset -5px -5px 10px #ffb64d;
+    color: #ffffff;
+}
+/* --- Estilos para los créditos --- */
+.credits {
+    text-align: center;
+    margin-bottom: 30px; /* <- El único cambio es aquí */
+    color: #fafbff;
+    font-size: 14px;
+}
